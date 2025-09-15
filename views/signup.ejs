@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <%- include('./partials/head') %>
+    <title>Signup</title>
+  </head>
+  <body>
+    <%- include('./partials/nav') %>
+    <div class="container mt-5">
+      <form action="/user/signup" method="post" enctype="multipart/form-data">
+        <div class="mb-3">
+          <label for="fullName" class="form-label"><b>FullName</b></label>
+          <input
+            type="text"
+            name="fullName"
+            class="form-control"
+            id="fullName"
+            aria-describedby="emailHelp"
+            required
+          />
+        </div>
+        <div class="mb-3">
+          <label for="email" class="form-label"><b>Email Address</b></label>
+          <input
+            type="email"
+            class="form-control"
+            name="email"
+            id="email"
+            aria-describedby="emailHelp"
+            required
+          />
+          <div id="emailHelp" class="form-text">
+            We'll never share your email with anyone else.
+          </div>
+        </div>
+        <div class="mb-3">
+          <label for="password" class="form-label"><b>Password</b></label>
+          <input
+            type="password"
+            class="form-control"
+            name="password"
+            id="password"
+            required
+          />
+        </div>
+
+        <div class="mb-3">
+          <label for="profileImage" class="form-label"
+            ><b>Upload Profile Image</b>
+          </label>
+          <input
+            type="file"
+            class="form-control"
+            name="profileImage"
+            id="profileImage"
+          />
+        </div>
+
+        <button type="submit" class="btn btn-primary">Submit</button>
+      </form>
+    </div>
+    <%- include('./partials/script') %>
+  </body>
+</html>
